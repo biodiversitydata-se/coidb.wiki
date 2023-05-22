@@ -9,14 +9,14 @@ conda install -c bioconda coidb
 2. Download a release from the '**Releases**' section, unpack it and install:
 
 ```bash
-python setup.py install
+python -m pip install .
 ```
 
 3. Clone git repository and build
 
 ```bash
 git clone https://github.com/johnne/coidb.git
-python setup.py install
+python -m pip install .
 ```
 
 ### Dependencies
