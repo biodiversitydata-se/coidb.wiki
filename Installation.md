@@ -3,7 +3,7 @@
 1. Install with conda:
 
 ```bash
-conda install -c bioconda coidb
+conda install -c conda-forge -c bioconda coidb
 ```
 
 2. Download a release from the '**Releases**' section, unpack it and install:
